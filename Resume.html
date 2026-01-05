@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mosuru Rahul | Portfolio</title>
+
+    <style>
+        :root {
+            --bg: #f5f7fa;
+            --text: #222;
+            --card: white;
+            --primary: #0a66c2;
+        }
+
+        body.dark {
+            --bg: #121212;
+            --text: #eaeaea;
+            --card: #1f1f1f;
+            --primary: #4ea3ff;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "Arial", sans-serif;
+        }
+
+        body {
+            background: var(--bg);
+            color: var(--text);
+            transition: 0.3s ease;
+        }
+
+        /* Header / Hero */
+        header {
+            padding: 40px 20px;
+            text-align: center;
+            background: var(--primary);
+            color: white;
+        }
+
+        .profile-pic {
+            width: 160px;
+            height: 160px;
+            border-radius: 100%;
+            object-fit: cover;
+            border: 5px solid white;
+            margin-top: 20px;
+        }
+
+        .container {
+            width: 80%;
+            margin: auto;
+            padding: 40px 0;
+        }
+
+        section {
+            background: var(--card);
+            padding: 30px;
+            margin-bottom: 25px;
+            border-radius: 10px;
+            box-shadow: 0px 2px 6px rgba(0, 0, 0, 0.1);
+            transition: 0.3s;
+        }
+
+        h2 {
+            font-size: 26px;
+            color: var(--primary);
+            margin-bottom: 15px;
+        }
+
+        /* Skills */
+        .skill {
+            margin: 18px 0;
+        }
+
+        .skill-name {
+            font-size: 18px;
+            margin-bottom: 6px;
+        }
+
+        .skill-bar {
+            width: 100%;
+            height: 12px;
+            background: #dce6f9;
+            border-radius: 20px;
+            overflow: hidden;
+        }
+
+        .skill-level {
+            height: 12px;
+            width: 0;
+            background: var(--primary);
+            border-radius: 20px;
+            transition: width 1.2s ease;
+        }
+
+        /* Dark Mode Toggle */
+        .toggle-btn {
+            margin-top: 15px;
+            padding: 10px 20px;
+            background: white;
+            border: none;
+            border-radius: 6px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        /* Download Button */
+        .download-btn {
+            margin-top: 20px;
+            padding: 12px 20px;
+            background: var(--primary);
+            color: white;
+            text-decoration: none;
+            border-radius: 8px;
+            display: inline-block;
+        }
+
+        /* Footer */
+        .footer {
+            background: var(--primary);
+            color: white;
+            padding: 20px;
+            text-align: center;
+            margin-top: 40px;
+        }
+
+        .social-links a {
+            color: white;
+            margin: 0 12px;
+            font-size: 20px;
+            text-decoration: none;
+        }
+
+        @media (max-width: 768px) {
+            .container {
+                width: 92%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!------------ HERO SECTION ------------>
+    <header>
+        <h1>Mosuru Rahul</h1>
+        <p>Nagari, India • rahulmosuru2005@gmail.com • +91 8639824252</p>
+
+        <!-- Your Uploaded Photo -->
+        <img src="profile.jpg" class="profile-pic" alt="Profile Photo" />
+
+        <br />
+
+        <!-- Dark mode toggle -->
+        <button class="toggle-btn" onclick="toggleDarkMode()">Toggle Dark Mode</button>
+
+        <br />
+
+        <!-- Download Resume -->
+        <a class="download-btn" href="resume.pdf" download>Download Resume</a>
+    </header>
+
+    <div class="container">
+
+        <!------------ SUMMARY ------------>
+        <section>
+            <h2>Summary</h2>
+            <p>
+                Detail-oriented individual skilled in Python and C programming.
+                Strong analytical thinking and communication abilities.
+                Quick learner with adaptability and strong teamwork mindset.
+            </p>
+        </section>
+
+        <!------------ SKILLS + ANIMATED BARS ------------>
+        <section>
+            <h2>Skills</h2>
+
+            <div class="skill">
+                <div class="skill-name">Python</div>
+                <div class="skill-bar"><div class="skill-level" data-level="85%"></div></div>
+            </div>
+
+            <div class="skill">
+                <div class="skill-name">C Programming</div>
+                <div class="skill-bar"><div class="skill-level" data-level="80%"></div></div>
+            </div>
+
+            <div class="skill">
+                <div class="skill-name">Problem Solving</div>
+                <div class="skill-bar"><div class="skill-level" data-level="75%"></div></div>
+            </div>
+
+            <div class="skill">
+                <div class="skill-name">Communication Skills</div>
+                <div class="skill-bar"><div class="skill-level" data-level="70%"></div></div>
+            </div>
+
+        </section>
+
+        <!------------ EDUCATION ------------>
+        <section>
+            <h2>Education</h2>
+            <p><strong>Bachelor of Engineering</strong><br>Sri Venkatesa Perumal College</p>
+            <br>
+            <p><strong>High School Diploma</strong><br>Sri Chaitanya School – Puttur (2020)</p>
+            <br>
+            <p><strong>Intermediate</strong><br>Sri Sai Jyothi Junior College – Puttur (2023)</p>
+        </section>
+
+        <!------------ LANGUAGES ------------>
+        <section>
+            <h2>Languages</h2>
+            <p>• Telugu — Native</p>
+            <p>• English — Upper Intermediate (B2)</p>
+            <p>• Tamil — Intermediate (B1)</p>
+        </section>
+
+        <!------------ CERTIFICATIONS ------------>
+        <section>
+            <h2>Certifications</h2>
+            <p>ICCII</p>
+        </section>
+
+        <!------------ ACTIVITIES ------------>
+        <section>
+            <h2>Activities</h2>
+            <p>• Volunteer</p>
+            <p>• Cricket</p>
+        </section>
+
+    </div>
+
+    <!------------ FOOTER ------------>
+    <div class="footer">
+        <p>© 2025 Rahul | Portfolio</p>
+
+        <div class="social-links">
+            <a href="#" title="GitHub">🐱‍💻</a>
+            <a href="#" title="LinkedIn">🔗</a>
+            <a href="mailto:rahulmosuru2005@gmail.com" title="Email">✉️</a>
+        </div>
+    </div>
+
+    <script>
+        // Dark Mode Toggle
+        function toggleDarkMode() {
+            document.body.classList.toggle("dark");
+        }
+
+        // Animate Skill Bars
+        const skillBars = document.querySelectorAll(".skill-level");
+        window.onload = () => {
+            skillBars.forEach(bar => {
+                const level = bar.getAttribute("data-level");
+                bar.style.width = level;
+            });
+        };
+    </script>
+
+</body>
+</html>
